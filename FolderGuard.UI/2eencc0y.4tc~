@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <RootNamespace>FolderGuard.UI</RootNamespace>
+    <AssemblyName>FolderGuard</AssemblyName>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+	  <ApplicationIcon>folderguard_logo.ico</ApplicationIcon> 
+
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FolderGuard.Entities\FolderGuard.Entities.csproj" />
+    <ProjectReference Include="..\FolderGuard.Business\FolderGuard.Business.csproj" />
+  </ItemGroup>
+
+  <!-- Microsoft.VisualBasic para InputBox en MainForm -->
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+  </ItemGroup>
+</Project>
